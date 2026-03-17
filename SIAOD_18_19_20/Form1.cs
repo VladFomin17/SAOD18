@@ -72,6 +72,7 @@ public partial class Form1 : Form
         for (int i = 0; i < MAX_ELEMENTS; i++)
         {
             A[i] = rnd.Next(10, 100);
+            heapUp(i);
         }
 
         clearTabs();
@@ -114,14 +115,26 @@ public partial class Form1 : Form
         for (int r = 0; r < DATAGRID2_ROWS; r++)
             for (int c = 0; c < DATAGRID_COLUMNS; c++)
                 dataGridView2.Rows[r].Cells[c].Value = null;
-    }
 
-    private void clearQueue_Click(object sender, EventArgs e)
-    {
-        clearTabs();
         for (int i = 0; i < MAX_ELEMENTS; i++)
             dataGridView3.Rows[0].Cells[i].Value = null;
         for (int i = 0; i < MAX_ELEMENTS; i++)
             dataGridView1.Rows[0].Cells[i].Value = null;
+    }
+
+    private void clearQueue_Click(object sender, EventArgs e)
+    {
+        Array.Clear(A, 0, A.Length);
+        clearTabs();
+    }
+
+    private void heapUp(int k)
+    {
+        while (k > 0 && A[(k - 1) / 2] < A[k])
+        {
+            (A[k], A[(k - 1) / 2]) = (A[(k - 1) / 2], A[k]);
+
+            k = (k - 1) / 2;
+        }
     }
 }
