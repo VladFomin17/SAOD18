@@ -92,9 +92,9 @@ public partial class Form1 : Form
     {
         int index = 0;
         int levels = (int)Math.Ceiling(Math.Log(MAX_ELEMENTS + 1, 2));
+        int baseStep = (int)Math.Pow(2, levels - 1);
         for (int level = 0; level < levels; level++)
         {
-            int baseStep = (int)Math.Pow(2, levels - 1);
             int elements = (int)Math.Pow(2, level);
             int step = baseStep / elements;
             int col = step - 1;
