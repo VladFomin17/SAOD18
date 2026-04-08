@@ -63,6 +63,7 @@ partial class Form1
         addNew.TabIndex = 0;
         addNew.Text = "Вставить новый";
         addNew.UseVisualStyleBackColor = true;
+        addNew.Click += addNew_Click;
         // 
         // clearQueue
         // 
@@ -84,6 +85,7 @@ partial class Form1
         getMax.TabIndex = 2;
         getMax.Text = "Извлечь наибольший";
         getMax.UseVisualStyleBackColor = true;
+        getMax.Click += getMax_Click;
         // 
         // createQueue
         // 
@@ -108,25 +110,26 @@ partial class Form1
         // 
         // changePriority
         // 
-        changePriority.Location = new Point(386, 61);
+        changePriority.Location = new Point(466, 63);
         changePriority.Margin = new Padding(3, 4, 3, 4);
         changePriority.Name = "changePriority";
         changePriority.Size = new Size(226, 32);
         changePriority.TabIndex = 5;
         changePriority.Text = "Изменить приоритет";
         changePriority.UseVisualStyleBackColor = true;
+        changePriority.Click += changePriority_Click;
         // 
         // label1
         // 
-        label1.Location = new Point(619, 61);
+        label1.Location = new Point(698, 65);
         label1.Name = "label1";
-        label1.Size = new Size(53, 32);
+        label1.Size = new Size(22, 32);
         label1.TabIndex = 6;
-        label1.Text = "c (idx)";
+        label1.Text = "c";
         // 
         // numericUpDown2
         // 
-        numericUpDown2.Location = new Point(679, 61);
+        numericUpDown2.Location = new Point(726, 66);
         numericUpDown2.Margin = new Padding(3, 4, 3, 4);
         numericUpDown2.Name = "numericUpDown2";
         numericUpDown2.Size = new Size(66, 27);
@@ -134,15 +137,15 @@ partial class Form1
         // 
         // label2
         // 
-        label2.Location = new Point(752, 61);
+        label2.Location = new Point(798, 68);
         label2.Name = "label2";
-        label2.Size = new Size(75, 31);
+        label2.Size = new Size(30, 31);
         label2.TabIndex = 8;
-        label2.Text = "на (value)";
+        label2.Text = "на";
         // 
         // numericUpDown3
         // 
-        numericUpDown3.Location = new Point(834, 61);
+        numericUpDown3.Location = new Point(834, 67);
         numericUpDown3.Margin = new Padding(3, 4, 3, 4);
         numericUpDown3.Name = "numericUpDown3";
         numericUpDown3.Size = new Size(66, 27);
